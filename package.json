@@ -1,0 +1,16 @@
+{
+  "name": "mentor-api-codigo-caixa",
+  "version": "1.0.0",
+  "description": "API do Mentor para o App Código Caixa",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sql.js": "^1.12.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.1"
+  }
+}
